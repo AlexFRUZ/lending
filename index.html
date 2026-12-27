@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Покладіть слухавку: як зупинити телефонних шахраїв</title>
+  <meta name="description" content="Чому люди самі віддають гроші «службі безпеки банку» та як зупинити таку розмову за одну секунду.">
+  <meta property="og:title" content="Вам дзвонять із банку? Покладіть слухавку">
+  <meta property="og:description" content="Мінітест, сценарій розмови із шахраєм і номер вашого банку.">
+  <meta property="og:image" content="images/kartka.png">
+  <meta name="theme-color" content="#ffc93c">
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/bootstrap.min.css">
+  <link rel="stylesheet" href="mystyle.css">
+</head>
+<body>
+  <a class="skip" href="#main">До основного вмісту</a>
+  <header class="top"><div class="container-xl">
+    <a class="name" href="#main">Покладіть слухавку</a>
+    <nav aria-label="Розділи"><a href="#check">Перевірити себе</a><a href="#steps">Що робити</a><a href="#next">Номер банку</a></nav>
+  </div></header>
+
+  <main id="main">
+    <!-- 1. Заголовок публікації -->
+    <section class="hero on-yellow">
+      <div class="container-xl"><div class="row align-items-center">
+        <div class="col-lg-6">
+          <h1>Вам дзвонять із банку? Покладіть слухавку</h1>
+          <p class="hook">Справжній банк не образиться.</p>
+          <p>Шахраям не треба зламувати банк. Вони телефонують людям, лякають їх і квапять. Це стосується кожного, хто має картку: і вас, і ваших батьків. За кілька хвилин ви навчитеся впізнавати такий дзвінок і переривати його.</p>
+          <button class="btn btn-stop mt-2" id="hang" type="button">Покласти слухавку</button>
+          <p class="after" id="after" role="status"></p>
+        </div>
+        <div class="col-lg-6"><canvas id="phone" width="1200" height="900" role="img" aria-label="Синій дисковий телефон із піднятою слухавкою"></canvas></div>
+      </div></div>
+    </section>
+
+    <!-- 2. Проблема в конкретній ситуації -->
+    <section>
+      <div class="container-xl">
+        <h2>«Захист» за 162 тисячі гривень</h2>
+        <div class="row gy-4">
+          <div class="col-lg-6">
+            <p>Чернігів. Сорокарічній жінці телефонує чоловік і каже, що він зі служби безпеки банку. Мовляв, застосунок треба терміново захистити від сторонніх, а для цього переказати гроші на картку, номер якої він продиктує.</p>
+            <p>Потім слухавку бере «колега». Вона вмовляє оформити кредит і теж переказати його. Щойно гроші пішли, зв’язок обривається.</p>
+          </div>
+          <div class="col-lg-6">
+            <p class="loss mb-3">−162 000</p>
+            <p>Втрачено 162 000 грн, частина з них кредитні. Поліція відкрила провадження за статтею 190 Кримінального кодексу («Шахрайство»).</p>
+            <p class="src">Джерело: <a href="https://talan.bank.gov.ua/uploads/navchalni_materialy/keis-kartka-5.pdf" target="_blank" rel="noopener">НБУ, Центр фінансових знань «Талан»: кейс-картка № 5 «Фейкові працівники банку»</a>.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Ключова цифра, факт, порівняння -->
+    <section class="on-blue nums">
+      <div class="container-xl">
+        <h2>Операцій менше, збитків більше</h2>
+        <div class="row gy-5 align-items-end">
+          <div class="col-lg-6 main"><div class="n">1,4 млрд грн</div><p>втратили українці через шахрайство з платіжними картками у 2025 році.</p></div>
+          <div class="col-sm-6 col-lg-3"><div class="n" style="white-space:normal">90% збитків</div><p>спричинила соціальна інженерія: людей переконали самих віддати гроші, коди чи паролі.</p></div>
+          <div class="col-sm-6 col-lg-3"><div class="n" style="white-space:normal">−5% і +24%</div><p>Шахрайських операцій за рік поменшало, а збитки зросли.</p></div>
+        </div>
+        <p class="note">Середня сума однієї шахрайської операції зросла з 4 247 до 5 536 грн. Для читача це означає просте: технічний захист карток діє, тому шахраї полюють на довіру. Дані Національного банку за 2025 рік порівняно з 2024-м охоплюють усе карткове шахрайство, не лише телефонне.</p>
+        <p class="src">Джерела: <a href="https://epravda.com.ua/finances/zbitki-vid-shahraystva-z-platizhnimi-kartkami-v-ukrajini-zrosli-na-24-u-2025-820539/" target="_blank" rel="noopener">Українська правда: сума збитків від шахрайства з картками зросла на чверть (дані НБУ), 17.04.2026</a>; <a href="https://mind.ua/news/20303926-shahrajstva-z-kartkami-stalo-menshe-ale-zbitki-zrosli-do-14-mlrd-grn-nbu" target="_blank" rel="noopener">Mind.ua: шахрайства з картками стало менше, але збитки зросли до 1,4 млрд грн (дані НБУ)</a>.</p>
+      </div>
+    </section>
+
+    <!-- 4. Причини й контекст -->
+    <section>
+      <div class="container-xl">
+        <h2>Чому це спрацьовує на розумних людях</h2>
+        <div class="row gy-5">
+          <div class="col-lg-6">
+            <p>Розмова побудована так, щоб не залишити часу на роздуми. Спочатку звучить тривога: «З вашої картки знімають гроші». Потім авторитет: «Я зі служби безпеки». Далі поспіх: «Діяти треба зараз». Міністерство юстиції пояснює, що під таким тиском критичне мислення слабшає і людина легше видає секретні дані.</p>
+            <p>З кібер- або телефонними шахраями за рік особисто стикалися 66% учасників опитування Rakuten Viber. Це відповіді користувачів месенджера, а не всіх українців, але масштаб вони показують.</p>
+            <p>Наслідки не обмежуються порожньою карткою. Людина може лишитися з кредитом, якого не планувала, і з соромом, через який мовчить. А мовчання допомагає шахраям.</p>
+          </div>
+          <div class="col-lg-6">
+            <figure class="quote"><blockquote>«Шахраї дедалі частіше впливають не на системи, а на поведінку людей».</blockquote><figcaption><b>Олексій Шабан</b>заступник голови Національного банку України</figcaption></figure>
+          </div>
+        </div>
+        <p class="src">Джерела: <a href="https://www.kmu.gov.ua/news/rekomendatsii-miniustu-iak-uberehtysia-vid-telefonnoho-shakhraistva" target="_blank" rel="noopener">Міністерство юстиції на Урядовому порталі: як уберегтися від телефонного шахрайства, 08.12.2023</a>; <a href="https://minfin.com.ua/ua/amp/2026/01/28/167117998/" target="_blank" rel="noopener">Мінфін: опитування Rakuten Viber про кібершахраїв, 28.01.2026</a>; <a href="https://vikna.tv/dozvillia/opytuvannia/opytuvannya-riven-kibergramotnosti-ukrayincziv-zrostaye/amp/" target="_blank" rel="noopener">Вікна: про вибірку опитування Rakuten Viber (понад 35 тисяч користувачів)</a>; <a href="https://news.dtkt.ua/finance/bank-system/111109-socmerezi-zalisaiutsia-naiposirenisim-metodom-saxraistva-z-kartkami-dani-nbu" target="_blank" rel="noopener">Дебет-Кредит: заява Олексія Шабана на старті кампанії #ШахрайГудбай, 16.05.2026</a>.</p>
+      </div>
+    </section>
+
+    <!-- 5. Різні голоси -->
+    <section class="on-mist">
+      <div class="container-xl">
+        <h2>Три голоси про один дзвінок</h2>
+        <div class="row gx-4 gy-4">
+          <div class="col-lg-4"><article class="voice"><p class="kind">Особистий досвід</p><h3>Аліна, Рівне</h3><blockquote>«Важко було в це повірити, що такі люди є шахраї».</blockquote><p>Шахраї видурили в неї 184 500 грн, зібраних на лікування раку. Обман вона помітила, лише коли сама набрала банк.</p><p class="src"><a href="https://podrobnosti.ua/2292305-vam-telefonujut-z-banku-jak-vberegtisja-vd-shahrav.html" target="_blank" rel="noopener">Подробиці: «Вам телефонують з банку», історія Аліни з Рівного</a></p></article></div>
+          <div class="col-lg-4"><article class="voice"><p class="kind">Погляд практика</p><h3>Юрій Виходець, начальник Департаменту кіберполіції</h3><p>На його думку, найсильніша зброя шахраїв лишається незмінною: наші емоції, довірливість і брак цифрових знань.</p><p class="src"><a href="https://www.kyivpost.com/uk/post/76018" target="_blank" rel="noopener">Kyiv Post: нова хвиля кампанії #ШахрайГудбай, 13.05.2026</a></p></article></div>
+          <div class="col-lg-4"><article class="voice"><p class="kind">Інший досвід</p><h3>Ганна Нелуп</h3><p>Їй зателефонували «з monobank», коли вона оформлювала паспорт. Ганна ввімкнула гучний зв’язок, і працівниця ЦНАПу запідозрила обман. Гроші вціліли: підтримка банку підтвердила, що номер чужий.</p><p class="src"><a href="https://focus.ua/uk/lifestyle/753350-telefonniy-dzvinok-vid-monobank-ukrajinka-led-ne-vtratila-groshi-cherez-shahraystvo" target="_blank" rel="noopener">Фокус: українка ледь не втратила гроші через дзвінок «від monobank», 07.05.2026</a></p></article></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. Взаємодія з читачем -->
+    <section class="tools" id="check">
+      <div class="container-xl">
+        <h2 class="mb-4">Перевірте себе до дзвінка</h2>
+        <p>Знайдіть номер свого банку, розпізнайте п’ять ситуацій і пройдіть розмову із шахраєм без ризику.</p>
+        <div class="nav" role="tablist" aria-label="Інструменти">
+          <button class="nav-link active" id="t1" data-bs-toggle="tab" data-bs-target="#p1" type="button" role="tab" aria-controls="p1" aria-selected="true">Номер мого банку</button>
+          <button class="nav-link" id="t2" data-bs-toggle="tab" data-bs-target="#p2" type="button" role="tab" aria-controls="p2" aria-selected="false">Мінітест</button>
+          <button class="nav-link" id="t3" data-bs-toggle="tab" data-bs-target="#p3" type="button" role="tab" aria-controls="p3" aria-selected="false">Сценарій розмови</button>
+        </div>
+        <div class="tab-content">
+          <div class="tab-pane fade show active" id="p1" role="tabpanel" aria-labelledby="t1">
+            <p class="mb-4">Оберіть банк. Це ті номери, за якими телефонуєте ви. Звірте їх із номером на звороті картки: банк може змінити контакти.</p>
+            <div class="row gy-4">
+              <div class="col-lg-7"><div class="banks"><button type="button" aria-pressed="false">ПриватБанк</button><button type="button" aria-pressed="false">monobank</button><button type="button" aria-pressed="false">Ощадбанк</button><button type="button" aria-pressed="false">ПУМБ</button><button type="button" aria-pressed="false">Райффайзен Банк</button><button type="button" aria-pressed="false">Укргазбанк</button><button type="button" aria-pressed="false">Сенс Банк</button><button type="button" aria-pressed="false">Укрсиббанк</button><button type="button" aria-pressed="false">А-Банк</button><button type="button" aria-pressed="false">ОТП Банк</button><button type="button" aria-pressed="false">Кредобанк</button><button type="button" aria-pressed="false">Креді Агріколь</button></div></div>
+              <div class="col-lg-5"><div class="answer" id="bank-out" aria-live="polite"><p class="mb-0">Оберіть банк, і тут з’явиться його номер. Немає вашого? Номер надруковано на звороті картки.</p></div></div>
+            </div>
+          </div>
+          <div class="tab-pane fade" id="p2" role="tabpanel" aria-labelledby="t2"><p class="mb-4">П’ять ситуацій. Вирішіть, продовжувати чи класти слухавку.</p><div class="panel" id="quiz"></div></div>
+          <div class="tab-pane fade" id="p3" role="tabpanel" aria-labelledby="t3"><p class="mb-4">Вам телефонують. Що ви зробите?</p><div class="panel" id="call" aria-live="polite"></div></div>
+        </div>
+        <p class="src">Джерела: <a href="https://minfin.com.ua/ua/ukrainian-banks-contacts/" target="_blank" rel="noopener">Мінфін: довідник контактів українських банків</a>; <a href="https://privatbank.ua/about/contacts" target="_blank" rel="noopener">ПриватБанк: контакти</a>; <a href="https://www.kmu.gov.ua/news/rekomendatsii-miniustu-iak-uberehtysia-vid-telefonnoho-shakhraistva" target="_blank" rel="noopener">Міністерство юстиції на Урядовому порталі: як уберегтися від телефонного шахрайства, 08.12.2023</a>; <a href="https://docs.google.com/document/d/1lO3vQaPPEE7PMyiQeZcyXP-thQRNb8ye/export?format=pdf" target="_blank" rel="noopener">Кіберполіція: основні поради з платіжної безпеки</a>.</p>
+      </div>
+    </section>
+
+    <!-- 7. Що можна зробити? -->
+    <section class="pt-0" id="steps">
+      <div class="container-xl">
+        <h2>Три кроки, якщо телефонує «банк»</h2>
+        <ol class="steps">
+          <li><div class="k">З чого почати?</div><div><h3>Покладіть слухавку.</h3><p>Не сперечайтеся й не пояснюйте. Завершити розмову можна посеред слова.</p><p class="who">Відповідальні: ви. Час: одна секунда.</p></div></li>
+          <li><div class="k">Що зробити далі?</div><div><h3>Подзвоніть у банк самі.</h3><p>Наберіть номер зі звороту картки. Якщо вже назвали код чи дані, попросіть негайно заблокувати картку та інтернет-банкінг. Якщо гроші списали, подайте звернення до кіберполіції: <a href="https://ticket.cyberpolice.gov.ua/" target="_blank" rel="noopener">ticket.cyberpolice.gov.ua</a> або <a href="tel:0800505170" class="text-nowrap">0 800 505 170</a>.</p><p class="who">Відповідальні: банк блокує картку, кіберполіція приймає звернення.</p></div></li>
+          <li><div class="k">Як перевірити результат?</div><div><h3>Переконайтеся, що нічого не змінилося.</h3><p>Банк підтвердив стан картки. У виписці немає незнайомих переказів, а в застосунку немає нових кредитів. Паролі, які могли дізнатися сторонні, змінено.</p><p class="who">Відповідальні: ви разом з оператором банку.</p></div></li>
+        </ol>
+        <p class="src">Джерела: <a href="https://promo.bank.gov.ua/stopfraud/" target="_blank" rel="noopener">НБУ: сайт кампанії #ШахрайГудбай</a>; <a href="https://www.kmu.gov.ua/news/rekomendatsii-miniustu-iak-uberehtysia-vid-telefonnoho-shakhraistva" target="_blank" rel="noopener">Міністерство юстиції на Урядовому порталі: як уберегтися від телефонного шахрайства, 08.12.2023</a>; <a href="https://ticket.cyberpolice.gov.ua/" target="_blank" rel="noopener">Кіберполіція: форма звернення</a>.</p>
+      </div>
+    </section>
+
+    <!-- 8. Можливі наслідки -->
+    <section class="on-mist">
+      <div class="container-xl">
+        <h2 class="mb-4">Один дзвінок, три фінали</h2>
+        <dl class="outcomes">
+          <div><dt><span>Кращий</span><span>0 грн</span></dt><dd><div class="bar" aria-hidden="true"><i style="--w:0.0%"></i></div>Ви поклали слухавку. Витрачено хвилину на дзвінок у банк.</dd></div>
+          <div><dt><span>Очікуваний</span><span>5 536 грн</span></dt><dd><div class="bar" aria-hidden="true"><i style="--w:3.4%"></i></div>Ви назвали код, шахраї провели одну операцію, а далі картку заблоковано.</dd></div>
+          <div><dt><span>Найгірший</span><span>162 000 грн</span></dt><dd><div class="bar" aria-hidden="true"><i style="--w:100.0%"></i></div>Ви виконували вказівки до кінця: віддали заощадження та оформили кредит.</dd></div>
+        </dl>
+        <p class="mt-4 mb-0">Довжина смуг відповідає сумі. Очікуваний варіант спирається на середню суму однієї шахрайської операції у 2025 році, найгірший на випадок із Чернігова. Це приклади, а не прогноз: фактична втрата може бути іншою.</p>
+        <p class="src">Джерела: <a href="https://mind.ua/news/20303926-shahrajstva-z-kartkami-stalo-menshe-ale-zbitki-zrosli-do-14-mlrd-grn-nbu" target="_blank" rel="noopener">Mind.ua: шахрайства з картками стало менше, але збитки зросли до 1,4 млрд грн (дані НБУ)</a>; <a href="https://talan.bank.gov.ua/uploads/navchalni_materialy/keis-kartka-5.pdf" target="_blank" rel="noopener">НБУ, Центр фінансових знань «Талан»: кейс-картка № 5 «Фейкові працівники банку»</a>.</p>
+      </div>
+    </section>
+
+    <!-- 9. Відео -->
+    <section class="on-yellow">
+      <div class="container-xl"><div class="row gy-4 align-items-center">
+        <div class="col-lg-4"><h2 class="mb-4">Найкоротша інструкція з безпеки</h2><p class="mb-0">Тринадцять секунд без звуку: що каже шахрай і чим закінчується розмова.</p></div>
+        <div class="col-lg-8"><video class="film" controls playsinline muted preload="metadata" poster="images/video-poster.webp" width="1280" height="720" aria-label="Відео без звуку: репліки шахрая з’являються біля телефона, потім слухавка лягає на місце"><source src="media/slukhavka.mp4" type="video/mp4"></video></div>
+      </div></div>
+    </section>
+
+    <!-- 10. Висновок -->
+    <section class="final">
+      <div class="container-xl"><div class="row gy-4">
+        <div class="col-lg-6"><h2>Поспіх потрібен лише шахраєві</h2></div>
+        <div class="col-lg-6"><p>Банк зачекає, доки ви передзвоните. Нехай покласти слухавку стане такою ж звичкою, як пристебнутися в машині: без сорому, без пояснень, щоразу.</p></div>
+      </div></div>
+    </section>
+
+    <!-- 11. Картка для поширення -->
+    <section class="on-mist">
+      <div class="container-xl"><div class="row gy-5 align-items-center">
+        <div class="col-lg-6">
+          <h2 class="mb-4">Надішліть тому, за кого хвилюєтеся</h2>
+          <p>Картка зрозуміла без сайту. Вона підійде для сімейного чату.</p>
+          <button class="btn btn-ink mt-2" id="share" type="button">Поділитися карткою</button>
+          <p class="mt-3 mb-0" id="share-msg" role="status"></p>
+          <p class="src">Джерела: <a href="https://www.kmu.gov.ua/news/rekomendatsii-miniustu-iak-uberehtysia-vid-telefonnoho-shakhraistva" target="_blank" rel="noopener">Міністерство юстиції на Урядовому порталі: як уберегтися від телефонного шахрайства, 08.12.2023</a>; <a href="https://promo.bank.gov.ua/stopfraud/" target="_blank" rel="noopener">НБУ: сайт кампанії #ШахрайГудбай</a>.</p>
+        </div>
+        <div class="col-lg-6"><img class="sharecard" src="images/kartka.png" width="1080" height="1350" loading="lazy" alt="Дзвонять із банку? Кладіть слухавку, якщо: просять код із SMS, CVV або пароль; лякають, що картку заблоковано чи зламано; кажуть переказати гроші або взяти кредит; просять установити програму чи перейти за посиланням. Потім подзвоніть у банк самі. Номер на звороті картки."></div>
+      </div></div>
+    </section>
+
+    <!-- 12. Наступна дія -->
+    <section class="on-blue" id="next">
+      <div class="container-xl"><div class="row gy-5">
+        <div class="col-lg-7">
+          <h2 class="mb-4">Збережіть номер банку зараз</h2>
+          <p>Коли телефонують і лякають, шукати номер ніколи. Збережіть його в контактах, поки спокійно.</p>
+          <div class="d-flex flex-wrap gap-3 mt-4">
+            <div><label class="visually-hidden" for="bank">Ваш банк</label><select class="form-select" id="bank"><option value="">Оберіть свій банк</option><option value="0">ПриватБанк</option><option value="1">monobank</option><option value="2">Ощадбанк</option><option value="3">ПУМБ</option><option value="4">Райффайзен Банк</option><option value="5">Укргазбанк</option><option value="6">Сенс Банк</option><option value="7">Укрсиббанк</option><option value="8">А-Банк</option><option value="9">ОТП Банк</option><option value="10">Кредобанк</option><option value="11">Креді Агріколь</option></select></div>
+            <button class="btn btn-yellow" id="save" type="button">Зберегти номер у контакти</button>
+          </div>
+          <p class="mt-3 mb-0" id="save-msg" role="status"></p>
+        </div>
+        <div class="col-lg-5">
+          <h3 class="mb-4">Дотичні матеріали</h3>
+          <ul class="rel"><li><a href="https://promo.bank.gov.ua/stopfraud/" target="_blank" rel="noopener">Правила платіжної безпеки від НБУ</a></li><li><a href="https://www.kmu.gov.ua/news/rekomendatsii-miniustu-iak-uberehtysia-vid-telefonnoho-shakhraistva" target="_blank" rel="noopener">Як уберегтися від телефонного шахрайства: поради Мін’юсту</a></li><li><a href="https://ticket.cyberpolice.gov.ua/" target="_blank" rel="noopener">Подати звернення до кіберполіції</a></li><li><a href="https://talan.bank.gov.ua/uploads/navchalni_materialy/keis-kartka-5.pdf" target="_blank" rel="noopener">Справжні справи для розбору: кейс-картка НБУ</a></li></ul>
+        </div>
+      </div></div>
+    </section>
+  </main>
+
+  <footer><div class="container-xl">
+    <details><summary>Усі джерела</summary><ul class="mt-3"><li><a href="https://epravda.com.ua/finances/zbitki-vid-shahraystva-z-platizhnimi-kartkami-v-ukrajini-zrosli-na-24-u-2025-820539/" target="_blank" rel="noopener">Українська правда: сума збитків від шахрайства з картками зросла на чверть (дані НБУ), 17.04.2026</a></li><li><a href="https://mind.ua/news/20303926-shahrajstva-z-kartkami-stalo-menshe-ale-zbitki-zrosli-do-14-mlrd-grn-nbu" target="_blank" rel="noopener">Mind.ua: шахрайства з картками стало менше, але збитки зросли до 1,4 млрд грн (дані НБУ)</a></li><li><a href="https://talan.bank.gov.ua/uploads/navchalni_materialy/keis-kartka-5.pdf" target="_blank" rel="noopener">НБУ, Центр фінансових знань «Талан»: кейс-картка № 5 «Фейкові працівники банку»</a></li><li><a href="https://news.dtkt.ua/finance/bank-system/111109-socmerezi-zalisaiutsia-naiposirenisim-metodom-saxraistva-z-kartkami-dani-nbu" target="_blank" rel="noopener">Дебет-Кредит: заява Олексія Шабана на старті кампанії #ШахрайГудбай, 16.05.2026</a></li><li><a href="https://www.kyivpost.com/uk/post/76018" target="_blank" rel="noopener">Kyiv Post: нова хвиля кампанії #ШахрайГудбай, 13.05.2026</a></li><li><a href="https://minfin.com.ua/ua/amp/2026/01/28/167117998/" target="_blank" rel="noopener">Мінфін: опитування Rakuten Viber про кібершахраїв, 28.01.2026</a></li><li><a href="https://vikna.tv/dozvillia/opytuvannia/opytuvannya-riven-kibergramotnosti-ukrayincziv-zrostaye/amp/" target="_blank" rel="noopener">Вікна: про вибірку опитування Rakuten Viber (понад 35 тисяч користувачів)</a></li><li><a href="https://podrobnosti.ua/2292305-vam-telefonujut-z-banku-jak-vberegtisja-vd-shahrav.html" target="_blank" rel="noopener">Подробиці: «Вам телефонують з банку», історія Аліни з Рівного</a></li><li><a href="https://focus.ua/uk/lifestyle/753350-telefonniy-dzvinok-vid-monobank-ukrajinka-led-ne-vtratila-groshi-cherez-shahraystvo" target="_blank" rel="noopener">Фокус: українка ледь не втратила гроші через дзвінок «від monobank», 07.05.2026</a></li><li><a href="https://www.kmu.gov.ua/news/rekomendatsii-miniustu-iak-uberehtysia-vid-telefonnoho-shakhraistva" target="_blank" rel="noopener">Міністерство юстиції на Урядовому порталі: як уберегтися від телефонного шахрайства, 08.12.2023</a></li><li><a href="https://promo.bank.gov.ua/stopfraud/" target="_blank" rel="noopener">НБУ: сайт кампанії #ШахрайГудбай</a></li><li><a href="https://ticket.cyberpolice.gov.ua/" target="_blank" rel="noopener">Кіберполіція: форма звернення</a></li><li><a href="https://docs.google.com/document/d/1lO3vQaPPEE7PMyiQeZcyXP-thQRNb8ye/export?format=pdf" target="_blank" rel="noopener">Кіберполіція: основні поради з платіжної безпеки</a></li><li><a href="https://minfin.com.ua/ua/ukrainian-banks-contacts/" target="_blank" rel="noopener">Мінфін: довідник контактів українських банків</a></li><li><a href="https://privatbank.ua/about/contacts" target="_blank" rel="noopener">ПриватБанк: контакти</a></li></ul></details>
+    <p class="mt-4 mb-0" style="max-width:none">Навчальний проєкт, 2026. Зображення та відео створено у 3D спеціально для цієї сторінки. Текст підготовлено за допомогою генеративного ШІ на основі наведених джерел.</p>
+  </div></footer>
+
+  <script type="application/json" id="data">{"btn": "Покласти слухавку", "done": "Готово. Тепер подзвоніть у банк самі: номер є на звороті картки.", "banks": [["ПриватБанк", "3700"], ["monobank", "0 800 205 205"], ["Ощадбанк", "0 800 210 800"], ["ПУМБ", "+38 044 290 7 290"], ["Райффайзен Банк", "0 800 400 504"], ["Укргазбанк", "0 800 309 000"], ["Сенс Банк", "0 800 502 050"], ["Укрсиббанк", "0 800 505 800"], ["А-Банк", "7776"], ["ОТП Банк", "+38 044 490 05 00"], ["Кредобанк", "0 800 500 850"], ["Креді Агріколь", "0 800 305 555"]], "quiz": [["«Служба безпеки» просить назвати код із SMS, щоб скасувати чужий переказ.", 0, "Код із SMS підтверджує операцію, а не скасовує її. Працівники банку кодів не запитують."], ["Ви самі набрали номер зі звороту картки. Оператор просить перші 6 і останні 4 цифри картки.", 1, "Так банк може уточнити, про яку картку йдеться. Строк дії, CVV та коди він не питатиме."], ["Вас просять переказати заощадження на «безпечний рахунок», доки триває перевірка.", 0, "Безпечних рахунків для порятунку грошей не буває. Це рахунок шахрая."], ["Покупець з оголошення просить лише 16-значний номер картки, щоб заплатити вам.", 1, "Для отримання платежу номера картки досить. Якщо попросять ще строк дії або CVV, припиняйте розмову."], ["«Працівник Нацбанку» просить установити програму, щоб перевірити ваш телефон.", 0, "Ні НБУ, ні банк, ні поліція не просять установлювати програми під час дзвінка."]]}</script>
+  <script src="js/bootstrap.bundle.min.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
